@@ -8,6 +8,7 @@ Repo scaffolding stage — frontend prototype exists, backend and real implement
 - [x] Product requirements/scope drafted (`frontend/prototype/Requirements.dc.html`)
 - [x] CLAUDE.md and PROGRESS.md set up for Claude Code orientation
 - [x] Git repository initialized, pushed to GitHub (`github.com/anandasish/LangLang`, `main` branch)
+- [x] README.md populated with project overview, structure, stack, and prototype viewing instructions for GitHub visitors
 
 ## Next steps
 - [ ] Decide backend stack (Node/Express vs Python/FastAPI — see `backend/README.md`)
