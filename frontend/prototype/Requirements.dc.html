@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+doc-page:not(:defined){visibility:hidden}
+body{margin:0;background:#f4f4f2}
+*{box-sizing:border-box}
+h1,h2,h3{font-family:'Shantell Sans',cursive;color:#111;margin:0}
+p,li,td,th{font-family:'IBM Plex Sans',sans-serif;color:#222}
+</style>
+</helmet>
+<x-import component-from-global-scope="doc-page" from="./doc-page.js" size="letter" margin="0.85in" hint-size="100%,100%">
+
+<h1 style="font-size:30px;margin-bottom:4px">LangLang — Product Requirements</h1>
+<p style="color:rgba(0,0,0,0.5);font-size:13px;margin:0 0 28px">Language learning platform · prototype spec · last updated July 14, 2026</p>
+
+<h2 style="font-size:20px;margin-bottom:10px;border-bottom:2px solid #111;padding-bottom:6px">Current Features (Built)</h2>
+
+<h3 style="font-size:15px;margin:18px 0 6px">Authentication &amp; Onboarding</h3>
+<ul style="font-size:14px;line-height:1.7;margin:0 0 4px;padding-left:20px">
+  <li>Login / sign-up screen with email+password form validation and mock Google sign-in</li>
+  <li>Language selection screen (Japanese live; Spanish/French/German shown as "coming soon")</li>
+  <li>Returning users skip onboarding and land directly on the Dashboard</li>
+  <li>Interactive guided tutorial (Dashboard → Add Words → Practice hub → each of the 5 practice types → Profile), with step-back/skip, dimmed background, and highlighted target element; re-launchable anytime from the sidebar</li>
+</ul>
+
+<h3 style="font-size:15px;margin:18px 0 6px">Dashboard</h3>
+<ul style="font-size:14px;line-height:1.7;margin:0 0 4px;padding-left:20px">
+  <li>Streak counter, words-learned count, quiz accuracy stat tiles</li>
+  <li>"Start practice" and "Add words" quick actions</li>
+  <li>Placeholder chart slots for weekly progress and practice-type mix</li>
+</ul>
+
+<h3 style="font-size:15px;margin:18px 0 6px">Vocabulary Management</h3>
+<ul style="font-size:14px;line-height:1.7;margin:0 0 4px;padding-left:20px">
+  <li>Add Words/Phrases table (term, meaning, type, date added)</li>
+  <li>Inline add-word form; delete existing entries</li>
+  <li>Seeded with ~18 sample words/phrases; persists via localStorage</li>
+</ul>
+
+<h3 style="font-size:15px;margin:18px 0 6px">Practice Modes</h3>
+<ul style="font-size:14px;line-height:1.7;margin:0 0 4px;padding-left:20px">
+  <li><b>Memory Retrieval quiz</b> — auto-generated multiple-choice questions from the user's own vocabulary, with progress bar and score</li>
+  <li><b>Reading</b> — short passage using learned vocabulary with a comprehension question</li>
+  <li><b>Listening</b> — real text-to-speech audio playback, optional transcript reveal, comprehension question</li>
+  <li><b>Speaking</b> — real microphone recording, in-browser playback, mock AI pronunciation feedback</li>
+  <li><b>Writing / Chat</b> — scripted text chat with an AI tutor persona</li>
+  <li>Correct/incorrect answers are always indicated with green / red — the only color accents in the UI besides the tweakable brand accent</li>
+</ul>
+
+<h3 style="font-size:15px;margin:18px 0 6px">Account</h3>
+<ul style="font-size:14px;line-height:1.7;margin:0 0 4px;padding-left:20px">
+  <li>Profile screen (name, language, streak, words learned)</li>
+  <li>Log out (sidebar + profile), reset demo progress</li>
+</ul>
+
+<h3 style="font-size:15px;margin:18px 0 6px">Visual Design</h3>
+<ul style="font-size:14px;line-height:1.7;margin:0 0 4px;padding-left:20px">
+  <li>Minimalist white background, black text, handwritten Shantell Sans typeface</li>
+  <li>Color used sparingly: red = incorrect/errors, green = correct, tweakable brand accent for small details only</li>
+  <li>Tweakable accent color prop (red / blue / green / gold swatches)</li>
+</ul>
+
+<h2 style="font-size:20px;margin:32px 0 10px;border-bottom:2px solid #111;padding-bottom:6px">Future Features (Wishlist)</h2>
+<p style="font-size:13px;color:rgba(0,0,0,0.45);margin:0 0 12px">Add, remove, or re-prioritize freely — this section is a running list, not a commitment.</p>
+<ul style="font-size:14px;line-height:1.9;margin:0;padding-left:20px">
+  <li>Personalized dashboard greeting/prompt in place of the static "Welcome back, Aiko" — e.g. a quick recall question surfaced using the user's own vocabulary, such as "Aiko, what is the meaning of kanpai, arigatou?"</li>
+</ul>
+
+</x-import>
+
+</x-dc>
+</body>
+</html>

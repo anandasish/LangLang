@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<meta name="design_doc_mode" content="canvas">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap">
+<style>
+body{margin:0;background:#f4f2ec;font-family:'Kalam',cursive}
+.dv-turn{padding:40px 44px 32px;border-bottom:1px solid rgba(0,0,0,.08);scroll-margin-top:16px}
+.dv-thd{display:flex;align-items:baseline;gap:10px;margin:0 0 20px}
+.dv-tid{font:600 10px ui-monospace,Menlo,monospace;padding:3px 7px;background:#1a1a1a;color:#fff;border-radius:4px;text-decoration:none}
+.dv-tname{font:600 15px/1.2 'Kalam',cursive;color:#1a1a1a}
+.dv-opts{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+.dv-opt{flex:none;display:flex;flex-direction:column;gap:9px;scroll-margin-top:16px}
+.dv-oid{font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(0,0,0,.08);color:#1a1a1a;border-radius:5px;text-decoration:none}
+.dv-olabel{display:flex;align-items:baseline;gap:8px;font:400 13px/1.3 'Kalam',cursive;color:rgba(0,0,0,.6)}
+.dv-card{max-width:100%}
+.dv-opt:target .dv-oid{background:#c0392b;color:#fff}
+.dv-next{margin:22px 0 0;font:13px/1.6 'Kalam',cursive;color:rgba(0,0,0,.55)}
+</style>
+</helmet>
+<section class="dv-turn" id="t1">
+<div class="dv-thd"><a class="dv-tid" href="#t1">1</a><span class="dv-tname">Wireframes — all 10 screens (sidebar nav, Japanese-only demo)</span></div>
+<div class="dv-opts">
+<div class="dv-opt" id="1a"><div class="dv-olabel"><a class="dv-oid" href="#1a">1a</a>Register / Login</div><div class="dv-card" style="width:auto"><div style="width:560px;height:380px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="margin:auto;display:flex;flex-direction:column;align-items:center;gap:18px;padding:20px">
+  <div style="font-size:22px;font-weight:700;transform:rotate(-1deg)">日本語 App</div>
+  <div style="font-size:14px;color:rgba(0,0,0,0.55);">learn japanese, one word at a time or 10</div>
+  <div style="display:flex;flex-direction:column;gap:10px;margin-top:10px">
+    <div style="display:inline-block;padding:8px 16px;border:2px solid #1a1a1a;border-radius:6px;font-size:13px;font-weight:700;transform:rotate(-0.5deg);">◎ Continue with Google</div>
+    <div style="font-size:12px;color:rgba(0,0,0,0.55);text-align:center">— or —</div>
+    <div style="width:220px;height:36px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">email + password (secondary)</div>
+  </div>
+</div></div></div></div>
+<div class="dv-opt" id="1b"><div class="dv-olabel"><a class="dv-oid" href="#1b">1b</a>Select Language (first-time)</div><div class="dv-card" style="width:auto"><div style="width:560px;height:380px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="margin:auto;display:flex;flex-direction:column;align-items:center;gap:18px;padding:20px">
+  <div style="font-size:20px;font-weight:700;">Which language do you want to learn?</div>
+  <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;max-width:380px">
+    <div style="width:100px;height:80px;border:2px solid #1a1a1a;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:1">
+  <div style="font-size:22px">あ</div>
+  <div style="font-size:11px">Japanese</div>
+</div><div style="width:100px;height:80px;border:2px dashed rgba(0,0,0,0.35);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:0.4">
+  <div style="font-size:22px">🌐</div>
+  <div style="font-size:11px">Spanish (soon)</div>
+</div><div style="width:100px;height:80px;border:2px dashed rgba(0,0,0,0.35);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:0.4">
+  <div style="font-size:22px">🌐</div>
+  <div style="font-size:11px">French (soon)</div>
+</div><div style="width:100px;height:80px;border:2px dashed rgba(0,0,0,0.35);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:0.4">
+  <div style="font-size:22px">🌐</div>
+  <div style="font-size:11px">German (soon)</div>
+</div><div style="width:100px;height:80px;border:2px dashed rgba(0,0,0,0.35);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:0.4">
+  <div style="font-size:22px">🌐</div>
+  <div style="font-size:11px">English (soon)</div>
+</div><div style="width:100px;height:80px;border:2px dashed rgba(0,0,0,0.35);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:0.4">
+  <div style="font-size:22px">🌐</div>
+  <div style="font-size:11px">Hindi (soon)</div>
+</div>
+  </div>
+  <div style="display:inline-block;padding:8px 16px;border:2px solid #1a1a1a;border-radius:6px;font-size:13px;font-weight:700;transform:rotate(-0.5deg);">Continue →</div>
+</div></div></div></div>
+<div class="dv-opt" id="1c"><div class="dv-olabel"><a class="dv-oid" href="#1c">1c</a>Dashboard — new user + tutorial popup</div><div class="dv-card" style="width:auto"><div style="width:760px;height:420px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="width:112px;flex:none;border-right:2px dashed rgba(0,0,0,0.35);padding:14px 10px;display:flex;flex-direction:column;gap:10px;font-family:'Kalam', cursive">
+    <div style="font-size:15px;font-weight:700;margin-bottom:6px;transform:rotate(-1deg)">日本語<br/>App</div>
+    <div style="font-size:12px;padding:6px 8px;border:2px solid #1a1a1a;border-radius:6px;transform:rotate(-0.5deg)">Dashboard</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Add Words/Phrases</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Practice</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Profile</div>
+    <div style="margin-top:auto;font-size:10px;color:rgba(0,0,0,0.55)">v0.1 wireframe</div>
+  </div>
+<div style="flex:1;padding:24px;position:relative">
+  
+<div style="position:absolute;top:60px;left:130px;font-size:12px;color:#c0392b;font-weight:700;transform:rotate(-2deg)">← "Add Words" lives here!</div>
+<div style="position:absolute;top:56px;left:118px;width:1px;height:1px;border:8px solid transparent;border-right-color:#c0392b;transform:rotate(20deg)"></div>
+<div style="position:absolute;top:16px;right:24px;border:2px dashed #c0392b;border-radius:8px;padding:8px 12px;font-size:11px;color:#c0392b;max-width:160px;transform:rotate(1deg)">👋 Welcome! Quick tour popup (steps 1/4, skip / next)</div>
+  <div style="margin-top:60px;display:flex;flex-direction:column;align-items:center;gap:14px;justify-content:center;height:70%">
+    <div style="font-size:20px;font-weight:700;">You haven't added any words yet</div>
+    <div style="font-size:13px;color:rgba(0,0,0,0.55);">Add your first words or phrases to start tracking progress</div>
+    <div style="display:inline-block;padding:8px 16px;border:2px solid #1a1a1a;border-radius:6px;font-size:13px;font-weight:700;transform:rotate(-0.5deg);">+ Start Learning</div>
+  </div>
+</div></div></div></div>
+<div class="dv-opt" id="1d"><div class="dv-olabel"><a class="dv-oid" href="#1d">1d</a>Dashboard — existing user</div><div class="dv-card" style="width:auto"><div style="width:760px;height:420px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="width:112px;flex:none;border-right:2px dashed rgba(0,0,0,0.35);padding:14px 10px;display:flex;flex-direction:column;gap:10px;font-family:'Kalam', cursive">
+    <div style="font-size:15px;font-weight:700;margin-bottom:6px;transform:rotate(-1deg)">日本語<br/>App</div>
+    <div style="font-size:12px;padding:6px 8px;border:2px solid #1a1a1a;border-radius:6px;transform:rotate(-0.5deg)">Dashboard</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Add Words/Phrases</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Practice</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Profile</div>
+    <div style="margin-top:auto;font-size:10px;color:rgba(0,0,0,0.55)">v0.1 wireframe</div>
+  </div>
+<div style="flex:1;padding:20px;display:flex;flex-direction:column;gap:14px">
+  <div style="font-size:18px;font-weight:700;">Welcome back, Aiko 👋</div>
+  <div style="display:flex;gap:12px">
+    <div style="width:110px;height:60px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">🔥 12 day streak</div>
+    <div style="width:110px;height:60px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">248 words learned</div>
+    <div style="width:110px;height:60px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">86% quiz accuracy</div>
+  </div>
+  <div style="display:flex;gap:14px;flex:1">
+    <div style="width:55%;height:160px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">[ bar chart: words learned / week ]</div>
+    <div style="width:40%;height:160px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">[ pie chart: quiz type mix ]</div>
+  </div>
+  <div style="width:100%;height:50px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">recent activity: quiz completed, 12 new words added...</div>
+</div></div></div></div>
+<div class="dv-opt" id="1e"><div class="dv-olabel"><a class="dv-oid" href="#1e">1e</a>Add Words tracker</div><div class="dv-card" style="width:auto"><div style="width:780px;height:440px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="width:112px;flex:none;border-right:2px dashed rgba(0,0,0,0.35);padding:14px 10px;display:flex;flex-direction:column;gap:10px;font-family:'Kalam', cursive">
+    <div style="font-size:15px;font-weight:700;margin-bottom:6px;transform:rotate(-1deg)">日本語<br/>App</div>
+    <div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Dashboard</div><div style="font-size:12px;padding:6px 8px;border:2px solid #1a1a1a;border-radius:6px;transform:rotate(-0.5deg)">Add Words/Phrases</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Practice</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Profile</div>
+    <div style="margin-top:auto;font-size:10px;color:rgba(0,0,0,0.55)">v0.1 wireframe</div>
+  </div>
+<div style="flex:1;padding:20px;display:flex;flex-direction:column;gap:12px">
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <div style="font-size:18px;font-weight:700;">My Vocabulary</div>
+    <div style="display:flex;gap:8px"><div style="display:inline-block;padding:8px 16px;border:2px solid #1a1a1a;border-radius:6px;font-size:13px;font-weight:700;transform:rotate(-0.5deg);">⇪ Upload CSV/Excel/Text</div><div style="display:inline-block;padding:8px 16px;border:2px solid #1a1a1a;border-radius:6px;font-size:13px;font-weight:700;transform:rotate(-0.5deg);">+ Add new</div></div>
+  </div>
+  <div style="width:100%;height:30px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">🔍 search / filter by type: word, phrase, sentence</div>
+  <div style="border:2px solid #1a1a1a;border-radius:6px;overflow:hidden">
+    <div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr 1fr;background:#1a1a1a;color:#fff;font-size:12px;padding:8px">
+      <div>Term (JP)</div><div>Meaning</div><div>Type</div><div>Added</div><div>Actions</div>
+    </div>
+    
+    <div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr 1fr;font-size:12px;padding:8px;border-top:1px dashed rgba(0,0,0,0.35)">
+      <div>こんにちは</div><div>hello</div><div>word</div><div>7/9</div><div>✎ 🗑</div>
+    </div>
+    <div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr 1fr;font-size:12px;padding:8px;border-top:1px dashed rgba(0,0,0,0.35)">
+      <div>ありがとう</div><div>thank you</div><div>word</div><div>7/9</div><div>✎ 🗑</div>
+    </div>
+    <div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr 1fr;font-size:12px;padding:8px;border-top:1px dashed rgba(0,0,0,0.35)">
+      <div>お元気ですか？</div><div>how are you?</div><div>phrase</div><div>7/9</div><div>✎ 🗑</div>
+    </div>
+  </div>
+</div></div></div></div>
+<div class="dv-opt" id="1f"><div class="dv-olabel"><a class="dv-oid" href="#1f">1f</a>Quiz hub</div><div class="dv-card" style="width:auto"><div style="width:780px;height:420px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="width:112px;flex:none;border-right:2px dashed rgba(0,0,0,0.35);padding:14px 10px;display:flex;flex-direction:column;gap:10px;font-family:'Kalam', cursive">
+    <div style="font-size:15px;font-weight:700;margin-bottom:6px;transform:rotate(-1deg)">日本語<br/>App</div>
+    <div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Dashboard</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Add Words/Phrases</div><div style="font-size:12px;padding:6px 8px;border:2px solid #1a1a1a;border-radius:6px;transform:rotate(-0.5deg)">Practice</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Profile</div>
+    <div style="margin-top:auto;font-size:10px;color:rgba(0,0,0,0.55)">v0.1 wireframe</div>
+  </div>
+<div style="flex:1;padding:20px">
+  <div style="font-size:18px;font-weight:700;">Choose a practice type</div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px">
+    <div style="width:130px;height:130px;border:2px solid #1a1a1a;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:8px;text-align:center">
+      <div style="font-size:26px">🧠</div><div style="font-size:12px;font-weight:700">Memory Retrieval</div><div style="font-size:10px;color:rgba(0,0,0,0.55)">20 MCQ questions</div>
+    </div><div style="width:130px;height:130px;border:2px solid #1a1a1a;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:8px;text-align:center">
+      <div style="font-size:26px">📖</div><div style="font-size:12px;font-weight:700">Reading</div><div style="font-size:10px;color:rgba(0,0,0,0.55)">story + comprehension</div>
+    </div><div style="width:130px;height:130px;border:2px solid #1a1a1a;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:8px;text-align:center">
+      <div style="font-size:26px">🎧</div><div style="font-size:12px;font-weight:700">Listening</div><div style="font-size:10px;color:rgba(0,0,0,0.55)">audio + questions</div>
+    </div><div style="width:130px;height:130px;border:2px solid #1a1a1a;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:8px;text-align:center">
+      <div style="font-size:26px">🎙</div><div style="font-size:12px;font-weight:700">Speaking</div><div style="font-size:10px;color:rgba(0,0,0,0.55)">record & get feedback</div>
+    </div><div style="width:130px;height:130px;border:2px solid #1a1a1a;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:8px;text-align:center">
+      <div style="font-size:26px">⌨️</div><div style="font-size:12px;font-weight:700">Writing / Chat</div><div style="font-size:10px;color:rgba(0,0,0,0.55)">type with AI tutor</div>
+    </div>
+  </div>
+</div></div></div></div>
+<div class="dv-opt" id="1g"><div class="dv-olabel"><a class="dv-oid" href="#1g">1g</a>Memory retrieval quiz</div><div class="dv-card" style="width:auto"><div style="width:760px;height:420px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="width:112px;flex:none;border-right:2px dashed rgba(0,0,0,0.35);padding:14px 10px;display:flex;flex-direction:column;gap:10px;font-family:'Kalam', cursive">
+    <div style="font-size:15px;font-weight:700;margin-bottom:6px;transform:rotate(-1deg)">日本語<br/>App</div>
+    <div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Dashboard</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Add Words/Phrases</div><div style="font-size:12px;padding:6px 8px;border:2px solid #1a1a1a;border-radius:6px;transform:rotate(-0.5deg)">Practice</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Profile</div>
+    <div style="margin-top:auto;font-size:10px;color:rgba(0,0,0,0.55)">v0.1 wireframe</div>
+  </div>
+<div style="flex:1;padding:20px;display:flex;flex-direction:column;gap:14px">
+  <div style="width:100%;height:14px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">▓▓▓▓▓▓▓▓░░░░░░░░░░░░  question 8 / 20</div>
+  <div style="font-size:18px;font-weight:700;">What does "ありがとう" mean?</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:420px">
+    <div style="width:180px;height:44px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);border:2px solid #c0392b;color:#c0392b">Thank you</div><div style="width:180px;height:44px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">Good morning</div><div style="width:180px;height:44px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">Goodbye</div><div style="width:180px;height:44px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">Please</div>
+  </div>
+  <div style="font-size:13px;color:rgba(0,0,0,0.55);color:#c0392b">✓ Correct! "ありがとう" means "thank you".</div>
+  <div style="display:inline-block;padding:8px 16px;border:2px solid #1a1a1a;border-radius:6px;font-size:13px;font-weight:700;transform:rotate(-0.5deg);">Next question →</div>
+</div></div></div></div>
+<div class="dv-opt" id="1h"><div class="dv-olabel"><a class="dv-oid" href="#1h">1h</a>Reading practice</div><div class="dv-card" style="width:auto"><div style="width:780px;height:460px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="width:112px;flex:none;border-right:2px dashed rgba(0,0,0,0.35);padding:14px 10px;display:flex;flex-direction:column;gap:10px;font-family:'Kalam', cursive">
+    <div style="font-size:15px;font-weight:700;margin-bottom:6px;transform:rotate(-1deg)">日本語<br/>App</div>
+    <div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Dashboard</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Add Words/Phrases</div><div style="font-size:12px;padding:6px 8px;border:2px solid #1a1a1a;border-radius:6px;transform:rotate(-0.5deg)">Practice</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Profile</div>
+    <div style="margin-top:auto;font-size:10px;color:rgba(0,0,0,0.55)">v0.1 wireframe</div>
+  </div>
+<div style="flex:1;padding:20px;display:flex;gap:16px">
+  <div style="flex:1.2;display:flex;flex-direction:column;gap:8px">
+    <div style="font-size:16px;font-weight:700;">Short Story (AI generated)</div>
+    <div style="width:100%;height:160px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">私は毎朝コーヒーを飲みます。それから仕事に行きます。 (placeholder generated text using learnt words)</div>
+  </div>
+  <div style="flex:1;display:flex;flex-direction:column;gap:10px">
+    <div style="font-size:16px;font-weight:700;">Comprehension</div>
+    <div style="width:100%;height:40px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">1. What does the person drink every morning?</div>
+    <div style="width:100%;height:70px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">a) tea  b) coffee  c) juice</div>
+    <div style="display:inline-block;padding:8px 16px;border:2px solid #1a1a1a;border-radius:6px;font-size:13px;font-weight:700;transform:rotate(-0.5deg);">Submit answers</div>
+  </div>
+</div></div></div></div>
+<div class="dv-opt" id="1i"><div class="dv-olabel"><a class="dv-oid" href="#1i">1i</a>Listening practice</div><div class="dv-card" style="width:auto"><div style="width:760px;height:420px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="width:112px;flex:none;border-right:2px dashed rgba(0,0,0,0.35);padding:14px 10px;display:flex;flex-direction:column;gap:10px;font-family:'Kalam', cursive">
+    <div style="font-size:15px;font-weight:700;margin-bottom:6px;transform:rotate(-1deg)">日本語<br/>App</div>
+    <div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Dashboard</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Add Words/Phrases</div><div style="font-size:12px;padding:6px 8px;border:2px solid #1a1a1a;border-radius:6px;transform:rotate(-0.5deg)">Practice</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Profile</div>
+    <div style="margin-top:auto;font-size:10px;color:rgba(0,0,0,0.55)">v0.1 wireframe</div>
+  </div>
+<div style="flex:1;padding:20px;display:flex;flex-direction:column;gap:16px">
+  <div style="font-size:18px;font-weight:700;">Listen and answer</div>
+  <div style="width:100%;height:70px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">▶  ⏸  ── ∿∿∿∿∿∿∿∿∿∿∿∿∿∿ ──   0:14 / 0:32   (AI generated audio)</div>
+  <div style="width:100%;height:30px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">[ show transcript ▾ ]  (hidden by default)</div>
+  <div style="font-size:15px;font-weight:700;">Q1. What time does the train leave?</div>
+  <div style="width:300px;height:36px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">a) 9:00  b) 9:30  c) 10:00</div>
+  <div style="display:inline-block;padding:8px 16px;border:2px solid #1a1a1a;border-radius:6px;font-size:13px;font-weight:700;transform:rotate(-0.5deg);">Submit</div>
+</div></div></div></div>
+<div class="dv-opt" id="1j"><div class="dv-olabel"><a class="dv-oid" href="#1j">1j</a>Speaking practice (mic)</div><div class="dv-card" style="width:auto"><div style="width:720px;height:420px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="width:112px;flex:none;border-right:2px dashed rgba(0,0,0,0.35);padding:14px 10px;display:flex;flex-direction:column;gap:10px;font-family:'Kalam', cursive">
+    <div style="font-size:15px;font-weight:700;margin-bottom:6px;transform:rotate(-1deg)">日本語<br/>App</div>
+    <div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Dashboard</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Add Words/Phrases</div><div style="font-size:12px;padding:6px 8px;border:2px solid #1a1a1a;border-radius:6px;transform:rotate(-0.5deg)">Practice</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Profile</div>
+    <div style="margin-top:auto;font-size:10px;color:rgba(0,0,0,0.55)">v0.1 wireframe</div>
+  </div>
+<div style="flex:1;padding:20px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center">
+  <div style="font-size:18px;font-weight:700;">Answer the question out loud</div>
+  <div style="width:420px;height:50px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">Q: 週末は何をしますか？ (What do you do on weekends?)</div>
+  <div style="width:70px;height:70px;border-radius:50%;border:3px solid #c0392b;display:flex;align-items:center;justify-content:center;font-size:24px;color:#c0392b">🎙</div>
+  <div style="font-size:12px;color:rgba(0,0,0,0.55);color:#c0392b">● recording... 0:04</div>
+  <div style="display:inline-block;padding:8px 16px;border:2px solid #1a1a1a;border-radius:6px;font-size:13px;font-weight:700;transform:rotate(-0.5deg);">Submit recording</div>
+  <div style="width:420px;height:60px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">AI feedback: pronunciation 8/10, try softening the "r" sound...</div>
+</div></div></div></div>
+<div class="dv-opt" id="1k"><div class="dv-olabel"><a class="dv-oid" href="#1k">1k</a>Writing / chat practice</div><div class="dv-card" style="width:auto"><div style="width:720px;height:460px;background:#fff;border:2px solid #1a1a1a;border-radius:2px;display:flex;overflow:hidden;font-family:'Kalam', cursive;color:#1a1a1a;position:relative;box-shadow:3px 3px 0 rgba(0,0,0,0.08)">
+<div style="width:112px;flex:none;border-right:2px dashed rgba(0,0,0,0.35);padding:14px 10px;display:flex;flex-direction:column;gap:10px;font-family:'Kalam', cursive">
+    <div style="font-size:15px;font-weight:700;margin-bottom:6px;transform:rotate(-1deg)">日本語<br/>App</div>
+    <div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Dashboard</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Add Words/Phrases</div><div style="font-size:12px;padding:6px 8px;border:2px solid #1a1a1a;border-radius:6px;transform:rotate(-0.5deg)">Practice</div><div style="font-size:12px;padding:6px 8px;border:1px dashed rgba(0,0,0,0.35);border-radius:6px;transform:rotate(0.3deg)">Profile</div>
+    <div style="margin-top:auto;font-size:10px;color:rgba(0,0,0,0.55)">v0.1 wireframe</div>
+  </div>
+<div style="flex:1;padding:16px;display:flex;flex-direction:column;gap:10px">
+  <div style="font-size:16px;font-weight:700;">Practice Writing (Text Chat with AI)</div>
+  <div style="flex:1;border:1.5px dashed rgba(0,0,0,0.35);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:8px;overflow:hidden">
+    <div style="align-self:flex-start;max-width:70%;border:2px solid #1a1a1a;border-radius:10px;padding:8px 12px;font-size:12px">こんにちは！今日は元気ですか？</div>
+    <div style="align-self:flex-end;max-width:70%;border:2px solid #c0392b;border-radius:10px;padding:8px 12px;font-size:12px">元気です、ありがとう <u>(underline = correction hint)</u></div>
+    <div style="align-self:flex-start;max-width:70%;border:2px solid #1a1a1a;border-radius:10px;padding:8px 12px;font-size:12px">いいですね！週末は何をしますか？</div>
+  </div>
+  <div style="display:flex;gap:8px"><div style="width:80%;height:36px;border:1.5px dashed rgba(0,0,0,0.35);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(0,0,0,0.55);">type your response in Japanese...</div><div style="display:inline-block;padding:8px 16px;border:2px solid #1a1a1a;border-radius:6px;font-size:13px;font-weight:700;transform:rotate(-0.5deg);">Send</div></div>
+  <div style="font-size:10px;color:rgba(0,0,0,0.55);">uses only your learnt vocabulary · inline correction feedback</div>
+</div></div></div></div>
+</div>
+<p class="dv-next">Try next: "tighten up <a class="dv-oid" href="#1e">1e</a> table" · "show tutorial differently" · "looks good, build the prototype"</p>
+</section>
+</x-dc>
+</body>
+</html>
